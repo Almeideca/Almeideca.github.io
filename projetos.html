@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projetos · Gustavo Lourenço</title>
-<meta name="claude:search" content="Página de projetos de um portfólio de desenvolvedor. Mostra o NotaCerta, uma API que valida XML de NF-e, com descrição, links para o código e uma demonstração interativa: cole ou envie o XML e veja os erros explicados em português. Visual em azul cobalto, amarelo e coral.">
+<meta name="claude:search" content="Página de projetos de um portfólio de desenvolvedor. Mostra o NotaCerta, uma API que valida XML de NF-e, com uma demonstração interativa, e o Extrato Inteligente, um app que categoriza o extrato bancário no navegador, com links para usar e para o código. Visual em azul cobalto, amarelo e coral.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,600..800,100,1&family=DM+Sans:wght@400;500;700&family=Press+Start+2P&display=swap" rel="stylesheet">
@@ -73,8 +73,36 @@
   </div>
 </div></section>
 
+<section class="band" id="extrato"><div class="wrap">
+  <article class="proj feature">
+    <div>
+      <span class="status ok">Pronto · versão 1</span>
+      <h2>Extrato Inteligente</h2>
+      <p>Envie o extrato do seu banco, em OFX ou CSV, e veja para onde foi o seu dinheiro: os gastos são categorizados sozinhos e aparecem em gráficos.</p>
+      <p class="why">Tudo roda no navegador, sem servidor: o extrato nunca sai do computador de quem usa.</p>
+      <div class="links">
+        <a class="go" href="https://almeideca.github.io/extrato-inteligente/" rel="noopener">Usar agora</a>
+        <a href="https://github.com/Almeideca/extrato-inteligente" rel="noopener">Ver código no GitHub</a>
+      </div>
+      <div class="tags"><span>React 19</span><span>TypeScript</span><span>Vite</span><span>Recharts</span><span>Vitest</span><span>GitHub Actions</span></div>
+    </div>
+    <div class="side">
+      <h3>O que ele faz</h3>
+      <ul class="checks">
+        <li>Lê OFX (1.x e 2.x) e CSV de qualquer banco</li>
+        <li>Corrige os acentos de arquivos em Windows-1252</li>
+        <li>Categoriza mercado, transporte, contas, Pix e mais</li>
+        <li>Aprende com as correções de categoria</li>
+        <li>Mostra o saldo do mês, gastos por categoria e por dia</li>
+        <li>Exporta o extrato categorizado em CSV</li>
+      </ul>
+      <p class="facts">54 testes automatizados · publicado pelo GitHub Actions</p>
+    </div>
+  </article>
+</div></section>
+
 <section class="contact band"><div class="wrap">
-  <h2>Gostou do projeto?</h2>
+  <h2>Gostou dos projetos?</h2>
   <p>Estou aberto a novas oportunidades como desenvolvedor.</p>
   <div class="btns"><a class="btn" href="index.html#contato">Falar comigo</a><a class="btn alt" href="https://github.com/Almeideca" rel="noopener">GitHub</a></div>
 </div></section>
