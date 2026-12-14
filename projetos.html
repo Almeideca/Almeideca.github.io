@@ -14,10 +14,11 @@
 
 <nav><div class="wrap">
   <b><a href="index.html">Gustavo.</a></b>
-  <a href="index.html">Início</a><a href="index.html#sobre">Sobre</a><a href="projetos.html" aria-current="page">Projetos</a><a href="index.html#habilidades">Habilidades</a><a href="index.html#contato">Contato</a>
+  <a class="home" href="index.html"><span aria-hidden="true">←</span> Início</a><a href="index.html#sobre">Sobre</a><a href="projetos.html" aria-current="page">Projetos</a><a href="index.html#habilidades">Habilidades</a><a href="index.html#contato">Contato</a>
 </div></nav>
 
 <header class="phead band"><div class="wrap">
+  <a class="voltar" href="index.html"><span aria-hidden="true">←</span> Voltar para o início</a>
   <h1>Projetos</h1>
   <p>Projetos prontos, com código aberto e que já dá para usar. Novos projetos entram aqui assim que ficam prontos.</p>
 </div></header>
@@ -30,7 +31,7 @@
       <p>API REST que valida o XML de uma NF-e e explica cada erro em português claro, com a correção sugerida, antes que a SEFAZ rejeite a nota.</p>
       <p class="why">Nasceu do dia a dia de suporte a ERP: muitos erros de nota dá para pegar antes de transmitir, mas a mensagem da SEFAZ é um código difícil de entender.</p>
       <div class="links">
-        <a class="go" href="#notacerta">Testar agora</a>
+        <a class="go" href="#notacerta" data-abrir-demo>Testar agora</a>
         <a href="https://github.com/Almeideca/notacerta" rel="noopener">Ver código no GitHub</a>
       </div>
       <div class="tags"><span>Java 21</span><span>Spring Boot</span><span>JUnit</span><span>Docker</span><span>GitHub Actions</span><span>Swagger</span></div>
@@ -48,10 +49,9 @@
       <p class="facts">49 testes automatizados · CI no GitHub Actions</p>
     </div>
   </article>
-</div></section>
-
-<section class="demo band" id="notacerta"><div class="wrap">
-  <h2>Teste o NotaCerta</h2>
+  <details class="demo" id="notacerta">
+    <summary><span>Testar o NotaCerta aqui no navegador</span><small>Cole um XML ou use um exemplo pronto</small></summary>
+    <div class="demo-grid">
   <p class="lead">Cole o XML de uma NF-e, envie um arquivo ou use um dos exemplos. A validação roda aqui no seu navegador com as mesmas regras e mensagens da API em Java, e nenhum dado sai do seu computador.</p>
   <div class="pane">
     <h3>XML da nota</h3>
@@ -71,7 +71,10 @@
     <details><summary>Ver a resposta em JSON, como a API devolve</summary><pre id="json"></pre></details>
     <p class="small">A API completa em Java e Spring Boot, com 49 testes automatizados, está em <a href="https://github.com/Almeideca/notacerta" rel="noopener">github.com/Almeideca/notacerta</a>.</p>
   </div>
+    </div>
+  </details>
 </div></section>
+
 
 <section class="band" id="extrato"><div class="wrap">
   <article class="proj feature">
@@ -571,6 +574,18 @@
   exemplo('x-erros');
 
 }
+</script>
+<script>
+(() => {
+  const demo = document.getElementById('notacerta');
+  const abrir = () => { if (location.hash === '#notacerta') { demo.open = true; demo.scrollIntoView({ block: 'start' }); } };
+  addEventListener('hashchange', abrir);
+  abrir();
+  document.querySelector('[data-abrir-demo]').addEventListener('click', (e) => {
+    e.preventDefault(); demo.open = true; history.replaceState(null, '', '#notacerta');
+    demo.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+})();
 </script>
 </body>
 </html>
