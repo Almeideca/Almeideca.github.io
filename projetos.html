@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projetos · Gustavo Lourenço</title>
-<meta name="claude:search" content="Página de projetos de um portfólio de desenvolvedor. Mostra o NotaCerta, uma API que valida XML de NF-e, com uma demonstração interativa, e o Extrato Inteligente, um app que categoriza o extrato bancário no navegador, com links para usar e para o código. Visual em azul cobalto, amarelo e coral.">
+<meta name="claude:search" content="Página de projetos de um portfólio de desenvolvedor. Mostra o NotaCerta, uma API que valida XML de NF-e, com uma demonstração interativa, o Extrato Inteligente, um app que categoriza o extrato bancário no navegador, e o Consulta CNPJ, que mostra a ficha de uma empresa a partir do CNPJ, com links para usar e para o código. Visual em azul cobalto, amarelo e coral.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,600..800,100,1&family=DM+Sans:wght@400;500;700&family=Press+Start+2P&display=swap" rel="stylesheet">
@@ -97,6 +97,34 @@
         <li>Exporta o extrato categorizado em CSV</li>
       </ul>
       <p class="facts">54 testes automatizados · publicado pelo GitHub Actions</p>
+    </div>
+  </article>
+</div></section>
+
+<section class="band" id="cnpj"><div class="wrap">
+  <article class="proj feature">
+    <div>
+      <span class="status ok">Pronto · versão 1</span>
+      <h2>Consulta CNPJ</h2>
+      <p>Digite um CNPJ e veja numa ficha só se a empresa está ativa, o que ela faz, onde fica e quem são os sócios. Um clique copia os dados prontos para o cadastro de cliente ou fornecedor.</p>
+      <p class="why">Já aceita o novo CNPJ com letras, que a Receita emite desde julho de 2026 e que muitos sistemas ainda recusam.</p>
+      <div class="links">
+        <a class="go" href="https://almeideca.github.io/consulta-cnpj/" rel="noopener">Usar agora</a>
+        <a href="https://github.com/Almeideca/consulta-cnpj" rel="noopener">Ver código no GitHub</a>
+      </div>
+      <div class="tags"><span>React 19</span><span>TypeScript</span><span>Vite</span><span>Vitest</span><span>API REST</span><span>GitHub Actions</span></div>
+    </div>
+    <div class="side">
+      <h3>O que ele faz</h3>
+      <ul class="checks">
+        <li>Valida os dígitos antes de consultar e aponta o erro</li>
+        <li>Aceita o CNPJ numérico e o novo alfanumérico</li>
+        <li>Mostra situação, porte, capital e regime (MEI ou Simples)</li>
+        <li>Lista atividades (CNAE), endereço com mapa e sócios</li>
+        <li>Copia os dados no formato de cadastro do ERP</li>
+        <li>Trata limite de consultas, falta de internet e demora</li>
+      </ul>
+      <p class="facts">44 testes automatizados · publicado pelo GitHub Actions</p>
     </div>
   </article>
 </div></section>
